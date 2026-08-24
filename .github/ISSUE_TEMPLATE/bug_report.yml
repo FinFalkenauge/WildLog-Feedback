@@ -1,0 +1,69 @@
+name: "🐛 Bug melden"
+description: Ein Problem oder unerwartetes Verhalten in WildLog melden.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du dir die Zeit nimmst! Je genauer die Angaben, desto schneller lässt sich das Problem finden.
+  - type: textarea
+    id: description
+    attributes:
+      label: Was ist passiert?
+      description: Eine klare, kurze Beschreibung des Problems.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Wie kann man das Problem nachstellen?
+      placeholder: |
+        1. Öffne ...
+        2. Tippe auf ...
+        3. Siehe Fehler
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Was hättest du stattdessen erwartet?
+    validations:
+      required: false
+  - type: input
+    id: build
+    attributes:
+      label: App-Version / Build-Nummer
+      description: Zu finden in den Einstellungen unter „Über AniDex" (z. B. 1.4 / 2026082323505200).
+      placeholder: "z. B. 1.4"
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Gerät
+      placeholder: "z. B. iPhone 15 Pro"
+    validations:
+      required: false
+  - type: input
+    id: ios_version
+    attributes:
+      label: iOS-Version
+      placeholder: "z. B. 18.1"
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Video
+      description: Falls vorhanden, hier reinziehen oder einfügen.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kurzer Check
+      options:
+        - label: Ich habe geprüft, dass es noch kein offenes Issue oder keine Diskussion zu diesem Problem gibt.
+          required: false

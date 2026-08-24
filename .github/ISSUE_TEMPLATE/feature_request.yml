@@ -1,0 +1,37 @@
+name: "💡 Feature-Wunsch"
+description: Eine Idee oder einen Wunsch für WildLog vorschlagen.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Für offene Diskussionen/Abstimmungen gerne auch die [Discussions](../discussions)
+        nutzen – dieses Formular eignet sich gut für einen konkreten, klar umrissenen Vorschlag.
+  - type: textarea
+    id: description
+    attributes:
+      label: Was schwebt dir vor?
+      description: Beschreibe den Wunsch so konkret wie möglich.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem löst das für dich?
+      description: Was funktioniert aktuell nicht oder nur umständlich?
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Hast du schon einen Workaround oder eine Idee, wie es umgesetzt werden könnte?
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kurzer Check
+      options:
+        - label: Ich habe geprüft, dass es noch kein offenes Issue oder keine Diskussion zu dieser Idee gibt.
+          required: false

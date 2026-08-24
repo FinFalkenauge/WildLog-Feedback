@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Offene Diskussion / Frage
+    url: https://github.com/FinFalkenauge/WildLog-Feedback/discussions
+    about: Für allgemeines Feedback, Fragen oder Ideen, die noch nicht spruchreif genug für ein einzelnes Issue sind.
